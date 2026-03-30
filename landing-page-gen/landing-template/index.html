@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{COMPANY_NAME}} — {{HERO_TEXT}}</title>
+  <meta name="description" content="{{COMPANY_NAME}} — {{HERO_TEXT}}. The modern software platform for teams that move fast.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,600&family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">{{COMPANY_NAME}}</a>
+      <div class="nav-links">
+        <a href="#method">How It Works</a>
+        <a href="#case-studies">Use Cases</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#close" class="nav-cta">Get Started Free</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#method">How It Works</a>
+    <a href="#case-studies">Use Cases</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#close" class="nav-cta">Get Started Free</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-label">SaaS Platform</div>
+      <h1 class="hero-headline">
+        {{HERO_TEXT}}
+      </h1>
+      <div class="hero-rule"></div>
+      <p class="hero-sub">
+        {{HERO_SUBTEXT}}
+      </p>
+      <a href="#pricing" class="btn btn-primary">Start Your Free Trial</a>
+    </div>
+    <div class="hero-ticker">
+      <div class="ticker-inner">
+        <span>10,000+ teams onboarded</span>
+        <span class="ticker-dot"></span>
+        <span>99.9% uptime SLA</span>
+        <span class="ticker-dot"></span>
+        <span>4.9★ on G2</span>
+        <span class="ticker-dot"></span>
+        <span>SOC2 Type II certified</span>
+        <span class="ticker-dot"></span>
+        <span>10,000+ teams onboarded</span>
+        <span class="ticker-dot"></span>
+        <span>99.9% uptime SLA</span>
+        <span class="ticker-dot"></span>
+        <span>4.9★ on G2</span>
+        <span class="ticker-dot"></span>
+        <span>SOC2 Type II certified</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== SOCIAL PROOF BAR ===== -->
+  <section class="proof-bar">
+    <div class="proof-bar-inner">
+      <span class="proof-label">Trusted by</span>
+      <div class="proof-logos">
+        <span class="proof-logo">Lattice</span>
+        <span class="proof-logo">Ramp</span>
+        <span class="proof-logo">Notion</span>
+        <span class="proof-logo">Linear</span>
+        <span class="proof-logo">Vercel</span>
+        <span class="proof-logo">Retool</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== METHOD / HOW IT WORKS ===== -->
+  <section class="method" id="method">
+    <div class="method-inner">
+      <div class="section-header">
+        <span class="section-label">How It Works</span>
+        <h2 class="section-title">From signup to<br>shipped — in minutes.</h2>
+      </div>
+      <div class="method-grid">
+        <div class="method-card">
+          <span class="method-num">01</span>
+          <div class="method-rule"></div>
+          <h3 class="method-card-title">{{FEATURE_1_TITLE}}</h3>
+          <p class="method-card-body">{{FEATURE_1_DESC}}</p>
+        </div>
+        <div class="method-card">
+          <span class="method-num">02</span>
+          <div class="method-rule"></div>
+          <h3 class="method-card-title">{{FEATURE_2_TITLE}}</h3>
+          <p class="method-card-body">{{FEATURE_2_DESC}}</p>
+        </div>
+        <div class="method-card">
+          <span class="method-num">03</span>
+          <div class="method-rule"></div>
+          <h3 class="method-card-title">{{FEATURE_3_TITLE}}</h3>
+          <p class="method-card-body">{{FEATURE_3_DESC}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== USE CASES — HORIZONTAL SCROLL ===== -->
+  <section class="case-studies" id="case-studies">
+    <div class="section-header section-header--wide">
+      <span class="section-label">Use Cases</span>
+      <h2 class="section-title">Built for teams that ship.</h2>
+    </div>
+    <div class="case-strip" id="case-strip">
+      <div class="case-card">
+        <div class="case-card-top">
+          <span class="case-tag">{{USE_CASE_1_TAG1}}</span>
+          <span class="case-tag">{{USE_CASE_1_TAG2}}</span>
+        </div>
+        <h3 class="case-card-title">{{USE_CASE_1_TITLE}}</h3>
+        <p class="case-card-stat">{{USE_CASE_1_STAT}}</p>
+        <div class="case-rule"></div>
+        <p class="case-card-body">{{USE_CASE_1_DESC}}</p>
+        <span class="case-link">Learn more →</span>
+      </div>
+      <div class="case-card">
+        <div class="case-card-top">
+          <span class="case-tag">{{USE_CASE_2_TAG1}}</span>
+          <span class="case-tag">{{USE_CASE_2_TAG2}}</span>
+        </div>
+        <h3 class="case-card-title">{{USE_CASE_2_TITLE}}</h3>
+        <p class="case-card-stat">{{USE_CASE_2_STAT}}</p>
+        <div class="case-rule"></div>
+        <p class="case-card-body">{{USE_CASE_2_DESC}}</p>
+        <span class="case-link">Learn more →</span>
+      </div>
+      <div class="case-card">
+        <div class="case-card-top">
+          <span class="case-tag">{{USE_CASE_3_TAG1}}</span>
+          <span class="case-tag">{{USE_CASE_3_TAG2}}</span>
+        </div>
+        <h3 class="case-card-title">{{USE_CASE_3_TITLE}}</h3>
+        <p class="case-card-stat">{{USE_CASE_3_STAT}}</p>
+        <div class="case-rule"></div>
+        <p class="case-card-body">{{USE_CASE_3_DESC}}</p>
+        <span class="case-link">Learn more →</span>
+      </div>
+      <div class="case-card">
+        <div class="case-card-top">
+          <span class="case-tag">{{USE_CASE_4_TAG1}}</span>
+          <span class="case-tag">{{USE_CASE_4_TAG2}}</span>
+        </div>
+        <h3 class="case-card-title">{{USE_CASE_4_TITLE}}</h3>
+        <p class="case-card-stat">{{USE_CASE_4_STAT}}</p>
+        <div class="case-rule"></div>
+        <p class="case-card-body">{{USE_CASE_4_DESC}}</p>
+        <span class="case-link">Learn more →</span>
+      </div>
+      <div class="case-card">
+        <div class="case-card-top">
+          <span class="case-tag">{{USE_CASE_5_TAG1}}</span>
+          <span class="case-tag">{{USE_CASE_5_TAG2}}</span>
+        </div>
+        <h3 class="case-card-title">{{USE_CASE_5_TITLE}}</h3>
+        <p class="case-card-stat">{{USE_CASE_5_STAT}}</p>
+        <div class="case-rule"></div>
+        <p class="case-card-body">{{USE_CASE_5_DESC}}</p>
+        <span class="case-link">Learn more →</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAND ===== -->
+  <section class="stats-band">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-number">10K+</span>
+        <span class="stat-desc">Teams Onboarded</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">99.9%</span>
+        <span class="stat-desc">Uptime SLA</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">50+</span>
+        <span class="stat-desc">Integrations</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">4.9★</span>
+        <span class="stat-desc">Rating on G2</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="pricing">
+    <div class="pricing-inner">
+      <div class="section-header">
+        <span class="section-label">Pricing</span>
+        <h2 class="section-title">Simple plans,<br>no surprises.</h2>
+      </div>
+      <div class="pricing-grid">
+
+        <!-- Starter -->
+        <div class="pricing-card">
+          <span class="pricing-tier">Starter</span>
+          <div class="pricing-rule"></div>
+          <div class="pricing-price">${{PRICE_STARTER}}<span>/mo</span></div>
+          <p class="pricing-desc">For individuals and small teams getting started.</p>
+          <ul class="pricing-features">
+            <li>Up to 1,000 tasks / month</li>
+            <li>5 integrations</li>
+            <li>Basic analytics dashboard</li>
+            <li>Email support</li>
+            <li>API access</li>
+          </ul>
+          <a href="#close" class="btn btn-outline">Get Started</a>
+        </div>
+
+        <!-- Pro -->
+        <div class="pricing-card pricing-card--featured">
+          <span class="pricing-badge">Most Popular</span>
+          <span class="pricing-tier">Pro</span>
+          <div class="pricing-rule"></div>
+          <div class="pricing-price">${{PRICE_PRO}}<span>/mo</span></div>
+          <p class="pricing-desc">For growing teams that need more power.</p>
+          <ul class="pricing-features">
+            <li>Unlimited tasks</li>
+            <li>25 integrations</li>
+            <li>Advanced analytics & reports</li>
+            <li>Priority support</li>
+            <li>Team collaboration</li>
+            <li>Custom workflows</li>
+          </ul>
+          <a href="#close" class="btn btn-primary">Get Started</a>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="pricing-card">
+          <span class="pricing-tier">Enterprise</span>
+          <div class="pricing-rule"></div>
+          <div class="pricing-price">${{PRICE_ENTERPRISE}}<span>/mo</span></div>
+          <p class="pricing-desc">For organizations that need scale and control.</p>
+          <ul class="pricing-features">
+            <li>Everything in Pro</li>
+            <li>Unlimited integrations</li>
+            <li>SSO & SAML</li>
+            <li>Dedicated account manager</li>
+            <li>Custom SLA</li>
+            <li>On-premise option</li>
+          </ul>
+          <a href="#close" class="btn btn-outline">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ACCORDION ===== -->
+  <section class="faq" id="faq">
+    <div class="faq-inner">
+      <div class="section-header">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Common questions,<br>straight answers.</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" id="faq-1">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-1-answer">
+            <span>{{FAQ_1_Q}}</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-1-answer">
+            <p>{{FAQ_1_A}}</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-2">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-2-answer">
+            <span>{{FAQ_2_Q}}</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-2-answer">
+            <p>{{FAQ_2_A}}</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-3">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-3-answer">
+            <span>{{FAQ_3_Q}}</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-3-answer">
+            <p>{{FAQ_3_A}}</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-4">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-4-answer">
+            <span>{{FAQ_4_Q}}</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-4-answer">
+            <p>{{FAQ_4_A}}</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-5">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-5-answer">
+            <span>{{FAQ_5_Q}}</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-5-answer">
+            <p>{{FAQ_5_A}}</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-6">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-6-answer">
+            <span>{{FAQ_6_Q}}</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-6-answer">
+            <p>{{FAQ_6_A}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLOSE — TWO COLUMN ===== -->
+  <section class="close" id="close">
+    <div class="close-inner">
+      <div class="close-left">
+        <div class="close-rule"></div>
+        <blockquote class="close-quote">
+          "{{TESTIMONIAL_QUOTE}}"
+        </blockquote>
+        <div class="close-attribution">
+          <span class="close-name">{{TESTIMONIAL_AUTHOR}}</span>
+          <span class="close-role">{{TESTIMONIAL_ROLE}}</span>
+        </div>
+      </div>
+      <div class="close-right">
+        <h2 class="close-headline">Ready to build<br>something great?</h2>
+        <p class="close-body">Start your free 14-day trial. No credit card. No commitment. Just the tools your team needs to ship faster and smarter.</p>
+        <a href="#" class="btn btn-primary btn-lg" id="cta-final">Start Your Free Trial</a>
+        <p class="close-note">Free for 14 days. Cancel anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">{{COMPANY_NAME}}</span>
+          <p class="footer-tagline">The modern platform for<br>teams that ship fast.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <span class="footer-col-title">Product</span>
+            <a href="#method">How It Works</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#">Changelog</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Company</span>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+          </div>
+          <div class="footer-col">
+            <span class="footer-col-title">Connect</span>
+            <a href="#">Twitter</a>
+            <a href="#">GitHub</a>
+            <a href="#">Discord</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-rule"></div>
+      <div class="footer-bottom">
+        <span>© 2025 {{COMPANY_NAME}}. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

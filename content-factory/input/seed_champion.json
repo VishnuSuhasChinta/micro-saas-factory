@@ -1,0 +1,23 @@
+{
+  "content_title": "seed_champion",
+  "slides": [
+    {
+      "slide": 1,
+      "heading": "5 Tips for Growth",
+      "subheading": "The brutalist way",
+      "paragraph": "Growth is about consistency and bold experiments. Let's look at how we build the engine."
+    },
+    {
+      "slide": 2,
+      "heading": "1. Analyze Results",
+      "subheading": "Look at the data",
+      "paragraph": "Don't guess what works. Let the AI ingest your metrics and find the patterns."
+    },
+    {
+      "slide": 3,
+      "heading": "2. Mutate One Variable",
+      "subheading": "Scientific testing",
+      "paragraph": "Change the hook OR the template. Never both at once."
+    }
+  ]
+}

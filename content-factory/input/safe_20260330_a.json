@@ -1,0 +1,11 @@
+{
+  "content_title": "how_to_write_better_code",
+  "slides": [
+    { "slide": 1, "heading": "How To Write Better Code", "subheading": "5 proven techniques" },
+    { "slide": 2, "heading": "Start With Why", "subheading": "Understand the problem before coding" },
+    { "slide": 3, "heading": "Keep It Simple", "subheading": "Simple code is easier to maintain" },
+    { "slide": 4, "heading": "Write Tests First", "subheading": "Tests guide your implementation" },
+    { "slide": 5, "heading": "Refactor Regularly", "subheading": "Clean code scales better" },
+    { "slide": 6, "heading": "Review With Others", "subheading": "Peer reviews catch mistakes" }
+  ]
+}

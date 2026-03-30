@@ -1,0 +1,42 @@
+[
+  {
+    "id": "exp_001",
+    "date": "2026-03-29",
+    "type": "champion",
+    "template": "brutalist-bold",
+    "input_file": "input/seed_champion.json",
+    "metrics": { "views": 2500, "likes": 120, "saves": 45 }
+  },
+  {
+    "id": "exp_002",
+    "date": "2026-03-30",
+    "type": "experiment",
+    "template": "minimal-dark",
+    "input_file": "input/data2.json",
+    "metrics": { "views": 1800, "likes": 75, "saves": 22 }
+  },
+  {
+    "id": "exp_003",
+    "date": "2026-03-30",
+    "type": "safe",
+    "template": "brutalist-bold",
+    "input_file": "input/safe_20260330.json",
+    "metrics": { "views": 2600, "likes": 130, "saves": 50 }
+  },
+  {
+    "id": "exp_004",
+    "date": "2026-03-30",
+    "type": "safe",
+    "template": "brutalist-bold",
+    "input_file": "input/safe_20260330_a.json",
+    "metrics": null
+  },
+  {
+    "id": "exp_005",
+    "date": "2026-03-30",
+    "type": "experiment",
+    "template": "brutalist-bold",
+    "input_file": "input/experiment_20260330.json",
+    "metrics": null
+  }
+]

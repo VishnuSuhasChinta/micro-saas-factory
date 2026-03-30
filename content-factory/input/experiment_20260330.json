@@ -1,0 +1,11 @@
+{
+  "content_title": "stop_doing_this_code",
+  "slides": [
+    { "slide": 1, "heading": "Stop Doing This When You Code", "subheading": "Your code will improve instantly" },
+    { "slide": 2, "heading": "Stop: Writing Code Without Tests", "subheading": "Untested code is broken code" },
+    { "slide": 3, "heading": "Stop: Ignoring Errors", "subheading": "Catch errors early, not in production" },
+    { "slide": 4, "heading": "Stop: Copy-Pasting Code", "subheading": "Duplication kills maintainability" },
+    { "slide": 5, "heading": "Stop: Skipping Code Reviews", "subheading": "Two eyes are better than one" },
+    { "slide": 6, "heading": "Start: Writing Better Code Today", "subheading": "Your future self will thank you" }
+  ]
+}

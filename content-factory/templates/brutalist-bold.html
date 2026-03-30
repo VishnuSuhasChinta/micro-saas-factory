@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&family=Inter:wght@900&display=swap');
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      width: 1080px;
+      height: 1080px;
+      background: #0a0a0a;
+      font-family: 'Inter', sans-serif;
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .bg-shapes {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    
+    .shape1 {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: linear-gradient(135deg, #ff6b35 0%, #f72585 100%);
+      border-radius: 50%;
+      top: -200px;
+      right: -200px;
+      opacity: 0.9;
+    }
+    
+    .shape2 {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: #4cc9f0;
+      bottom: -100px;
+      left: -100px;
+      transform: rotate(45deg);
+    }
+    
+    .shape3 {
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      background: #fee440;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(15deg);
+    }
+    
+    .content {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px;
+      z-index: 10;
+    }
+    
+    .slide-number {
+      position: absolute;
+      top: 40px;
+      left: 40px;
+      font-family: 'Space Mono', monospace;
+      font-size: 120px;
+      font-weight: 700;
+      color: #ffffff;
+      opacity: 0.15;
+      line-height: 1;
+    }
+    
+    .heading {
+      font-size: 90px;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1;
+      text-transform: uppercase;
+      letter-spacing: -3px;
+      margin-bottom: 24px;
+      position: relative;
+    }
+    
+    .heading::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 150px;
+      height: 12px;
+      background: #f72585;
+    }
+    
+    .subheading {
+      font-size: 32px;
+      font-weight: 400;
+      color: #b8b8b8;
+      line-height: 1.4;
+      max-width: 700px;
+    }
+    
+    .accent-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 8px;
+      background: linear-gradient(90deg, #ff6b35, #f72585, #4cc9f0, #fee440);
+    }
+    
+    .brand {
+      position: absolute;
+      top: 40px;
+      right: 40px;
+      font-family: 'Space Mono', monospace;
+      font-size: 18px;
+      color: #ffffff;
+      opacity: 0.6;
+    }
+    
+    .corner {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      border: 4px solid #ffffff;
+    }
+    
+    .corner-tl { top: 20px; left: 20px; border-right: none; border-bottom: none; }
+    .corner-tr { top: 20px; right: 20px; border-left: none; border-bottom: none; }
+    .corner-bl { bottom: 20px; left: 20px; border-right: none; border-top: none; }
+    .corner-br { bottom: 20px; right: 20px; border-left: none; border-top: none; }
+  </style>
+</head>
+<body>
+  <div class="bg-shapes">
+    <div class="shape1"></div>
+    <div class="shape2"></div>
+    <div class="shape3"></div>
+  </div>
+  
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+  
+  <div class="content">
+    <div class="slide-number">{{slide_number}}</div>
+    <div class="heading">{{heading}}</div>
+    <div class="subheading">{{subheading}}</div>
+  </div>
+  
+  <div class="brand">@yourhandle</div>
+  <div class="accent-bar"></div>
+</body>
+</html>

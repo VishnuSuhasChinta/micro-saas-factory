@@ -1,0 +1,30 @@
+{
+  "content_title": "ai_usage_tips",
+  "slides": [
+    {
+      "slide": 1,
+      "heading": "5 Tips for Using AI Effectively",
+      "subheading": "Maximize results by understanding how to work with AI tools"
+    },
+    {
+      "slide": 2,
+      "heading": "Give Clear Instructions",
+      "subheading": "Well-defined prompts lead to more accurate and useful outputs"
+    },
+    {
+      "slide": 3,
+      "heading": "Iterate and Refine",
+      "subheading": "Treat AI like a collaborator—improve results through multiple iterations"
+    },
+    {
+      "slide": 4,
+      "heading": "Validate Outputs",
+      "subheading": "Always review and verify AI-generated content for accuracy"
+    },
+    {
+      "slide": 5,
+      "heading": "Combine Tools",
+      "subheading": "Use multiple AI tools together to create more powerful workflows"
+    }
+  ]
+}

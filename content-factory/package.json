@@ -1,0 +1,12 @@
+{
+  "name": "ig-carousel-generator",
+  "version": "1.0.0",
+  "description": "Generate IG carousel PNGs from JSON",
+  "main": "generate.js",
+  "scripts": {
+    "start": "node generate.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  }
+}
